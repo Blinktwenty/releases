@@ -6,7 +6,7 @@
 
 Build better screen habits with intelligent on-device AI.
 
-[![Release: v1.0.0](https://img.shields.io/badge/release-v1.1.1-1cb954?style=flat)](https://github.com/Blinktwenty/releases/releases/latest)
+[![Release: v1.1.1](https://img.shields.io/badge/release-v1.1.1-1cb954?style=flat)](https://github.com/Blinktwenty/releases/releases/latest)
 [![License: Freeware](https://img.shields.io/badge/license-Freeware-04241b?style=flat)](LICENSE)
 [![macOS](https://img.shields.io/badge/macOS-available-1cb954?style=flat&logo=apple&logoColor=white)](https://github.com/Blinktwenty/releases/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-available-1cb954?style=flat&logo=windows&logoColor=white)](https://github.com/Blinktwenty/releases/releases/latest)
