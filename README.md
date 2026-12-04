@@ -6,7 +6,7 @@
 
 Build better screen habits with intelligent on-device AI.
 
-[![Release: v1.0.0](https://img.shields.io/badge/release-v1.0.0-1cb954?style=flat)](https://github.com/Blinktwenty/releases/releases/latest)
+[![Release: v1.0.0](https://img.shields.io/badge/release-v1.1.1-1cb954?style=flat)](https://github.com/Blinktwenty/releases/releases/latest)
 [![License: Freeware](https://img.shields.io/badge/license-Freeware-04241b?style=flat)](LICENSE)
 [![macOS](https://img.shields.io/badge/macOS-available-1cb954?style=flat&logo=apple&logoColor=white)](https://github.com/Blinktwenty/releases/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-available-1cb954?style=flat&logo=windows&logoColor=white)](https://github.com/Blinktwenty/releases/releases/latest)
@@ -47,9 +47,9 @@ Official builds are published on the [Releases page](https://github.com/Blinktwe
 
 | Platform | Status | Download |
 | --- | --- | --- |
-| macOS (Apple Silicon) | Available | [Blink20-1.0.0.dmg](https://github.com/Blinktwenty/releases/releases/download/v1.0.0/Blink20-1.0.0.dmg) |
-| Windows | Available | [Blink20-1.0.0.msi](https://github.com/Blinktwenty/releases/releases/download/v1.0.0/Blink20-1.0.0.msi) |
-| Linux (Debian/Ubuntu, amd64) | Available | [Blink20-1.0.0.deb](https://github.com/Blinktwenty/releases/releases/download/v1.0.0/Blink20-1.0.0.deb) |
+| macOS (Apple Silicon) | Available | [Blink20-1.1.1.dmg](https://github.com/Blinktwenty/releases/releases/download/v1.1.1/Blink20-1.1.1.dmg) |
+| Windows | Available | [Blink20-1.1.1.msi](https://github.com/Blinktwenty/releases/releases/download/v1.1.1/Blink20-1.1.1.msi) |
+| Linux (Debian/Ubuntu, amd64) | Available | [Blink20-1.1.1.deb](https://github.com/Blinktwenty/releases/releases/download/v1.1.1/Blink20-1.1.1.deb) |
 | iOS | Available | [App Store](https://apps.apple.com/ca/app/blink20/id6790842122) |
 | Android | Available | [Google Play](https://play.google.com/store/apps/details?id=blink20.main.app) |
 
@@ -57,7 +57,7 @@ Official builds are published on the [Releases page](https://github.com/Blinktwe
 
 1. Download the latest `.dmg` from the [Releases page](https://github.com/Blinktwenty/releases/releases/latest).
 2. Open the `.dmg` and drag Blink20 into your Applications folder.
-3. If macOS warns that the app is from an unidentified developer, right-click the app, choose Open, then confirm with Open.
+3. On first launch, macOS may warn that it cannot verify the app. Open System Settings > Privacy & Security and choose Open Anyway.
 
 ### Installing on Windows
 
@@ -68,7 +68,7 @@ Official builds are published on the [Releases page](https://github.com/Blinktwe
 ### Installing on Linux
 
 1. Download the latest `.deb` from the [Releases page](https://github.com/Blinktwenty/releases/releases/latest).
-2. Install it: `sudo apt install ./Blink20-1.0.0.deb` (or open it in a graphical package manager).
+2. Install it: `sudo apt install ./Blink20-1.1.1.deb` (or open it in a graphical package manager).
 3. Launch Blink20 from your application menu.
 
 ## Repository Layout
