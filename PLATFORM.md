@@ -10,4 +10,5 @@ Windows binaries are attached to the shared [Releases page](https://github.com/B
 
 | Version | Date | Notes |
 | --- | --- | --- |
+| [v1.1.1](https://github.com/Blinktwenty/releases/releases/tag/v1.1.1) | 2026-12-04 | 1.1.1 Windows build (MSI installer) |
 | [v1.0.0](https://github.com/Blinktwenty/releases/releases/tag/v1.0.0) | 2026-08-10 | First public Windows build (MSI installer) |
